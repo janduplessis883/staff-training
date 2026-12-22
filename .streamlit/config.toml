@@ -1,90 +1,49 @@
-# Amazon-inspired Streamlit Theme
-# To use: copy this content to .streamlit/config.toml or reference via base
+# Jupyter-inspired Streamlit Theme
+# Interactive computing aesthetic
+# Notebook-style with signature orange and clean cells
 
 [theme]
-# Core Amazon colors
-primaryColor = "#FF9900"             # Amazon orange - primary buttons, links, accents
-backgroundColor = "#FFFFFF"          # Clean white background
-secondaryBackgroundColor = "#F7F8F8" # Light gray for cards and secondary areas
-textColor = "#0F1111"                # Near-black text (Amazon's body text)
-linkColor = "#007185"                # Amazon teal for links
-borderColor = "#D5D9D9"              # Light gray borders
-
-# Code styling
-codeBackgroundColor = "#F7F8F8"
-codeTextColor = "#0F1111"
-
-# Widget styling
+base = "light"
+primaryColor = "#F37626"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F7F7"
+codeBackgroundColor = "#F7F7F7"
+textColor = "#212121"
+linkColor = "#2196F3"
+borderColor = "#E0E0E0"
 showWidgetBorder = true
 showSidebarBorder = true
-baseRadius = "12pxpx"       # Rounded corners like Amazon buttons
-buttonRadius = "12px"
-
-# Typography - Amazon uses their proprietary "Amazon Ember" but we use a similar sans-serif
-font = "'Open Sans':https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap"
-headingFont = "'Open Sans':https://fonts.googleapis.com/css2?family=Open+Sans:wght@600;700;800&display=swap"
-codeFont = "'Source Code Pro':https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500&display=swap"
-
-baseFontSize = 17
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+codeFontSize = "0.875rem"
+codeTextColor = "#212121"
+baseFontSize = 14
 baseFontWeight = 400
-codeFontSize = "13px"
-codeFontWeight = 400
-headingFontSizes = ["28px", "24px", "20px", "16px", "14px", "12px"]
-headingFontWeights = [700, 700, 600, 600, 500, 500]
-linkUnderline = false
+headingFontSizes = ["32px", "26px", "22px", "18px", "16px", "14px"]
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+linkUnderline = true
+chartCategoricalColors = ["#F37626", "#2196F3", "#4CAF50", "#9C27B0", "#FF5722", "#607D8B", "#E91E63"]
 
-# Semantic colors matching Amazon's UI
-blueColor = "#007185"   # Amazon teal/blue for links and info
-greenColor = "#067D62"  # Success green (Prime green variant)
-yellowColor = "#FFD814" # Amazon yellow (Buy button)
-orangeColor = "#FF9900" # Amazon orange
-redColor = "#B12704"    # Amazon price red / error
-violetColor = "#7B5AA6" # Supporting purple
-grayColor = "#565959"   # Secondary text gray
+# Jupyter-inspired palette
+orangeColor = "#F37626"
+blueColor = "#2196F3"
+greenColor = "#4CAF50"
+violetColor = "#9C27B0"
+redColor = "#E91E63"
+yellowColor = "#FFC107"
+grayColor = "#607D8B"
 
-# Green with background variants (for success states)
-greenBackgroundColor = "#E7F4E4"
-greenTextColor = "#067D62"
+dataframeBorderColor = "#E0E0E0"
+dataframeHeaderBackgroundColor = "#F0F0F0"
 
-# Red with background variants (for errors/alerts)
-redBackgroundColor = "#FFECEA"
-redTextColor = "#B12704"
-
-# Chart colors - Amazon-inspired palette
-chartCategoricalColors = [
-    "#FF9900",
-    "#232F3E",
-    "#007185",
-    "#067D62",
-    "#FFD814",
-    "#B12704",
-    "#565959",
-]
-chartSequentialColors = [
-    "#FFF8E7",
-    "#FFE8B3",
-    "#FFD580",
-    "#FFC24D",
-    "#FFAF1A",
-    "#FF9900",
-    "#E68A00",
-    "#CC7A00",
-    "#B36B00",
-    "#995C00",
-]
-
-# Dataframe styling
-dataframeBorderColor = "#D5D9D9"
-dataframeHeaderBackgroundColor = "#F7F8F8"
-
-# Sidebar - Amazon dark navy theme
 [theme.sidebar]
-backgroundColor = "#232F3E"          # Amazon dark navy
-secondaryBackgroundColor = "#37475A" # Lighter navy for hover/active
-codeBackgroundColor = "#37475A"
-textColor = "#FFFFFF"                # White text on dark
-borderColor = "#37475A"
-primaryColor = "#FF9900"             # Orange accents in sidebar
-
-[client]
-showSidebarNavigation = false
+backgroundColor = "#F7F7F7"
+secondaryBackgroundColor = "#EEEEEE"
+codeBackgroundColor = "#E8E8E8"
+textColor = "#212121"
+borderColor = "#CFCFCF"
+primaryColor = "#F37626"
+dataframeHeaderBackgroundColor = "#EEEEEE"
+dataframeBorderColor = "#CFCFCF"

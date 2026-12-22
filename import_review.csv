@@ -1,0 +1,570 @@
+﻿CSV line,Staff,Course,Reason
+2,Junaid Dost,BLS - Admin,Duplicate completion
+3,Jan Du Plessis,BLS - Admin,Duplicate completion
+4,Siamma Hameed,BLS - Admin,Duplicate completion
+6,Sally James,BLS - Admin,Duplicate completion
+7,Tracy Kennedy,BLS - Admin,Duplicate completion
+8,Joy Mark,BLS - Admin,No completion date
+10,Zoe Murfitt,BLS - Admin,Duplicate completion
+11,Rinku Patel,BLS - Admin,Duplicate completion
+12,Ceylon Reid,BLS - Admin,No completion date
+13,Joanna Ulawska,BLS - Admin,No completion date
+14,Sophie Barlow,BLS - Clinical Staff,Duplicate completion
+15,Rosa Barnard,BLS - Clinical Staff,Duplicate completion
+16,Jenny Bedford,BLS - Clinical Staff,Duplicate completion
+17,Jasmin Begum,BLS - Clinical Staff,No completion date
+18,Anna Cantlay,BLS - Clinical Staff,Duplicate completion
+19,Hana Damirji,BLS - Clinical Staff,Duplicate completion
+20,Nicola Darwent,BLS - Clinical Staff,Duplicate completion
+23,Shuman Hussein,BLS - Clinical Staff,Duplicate completion
+24,Rebecca Logan,BLS - Clinical Staff,Duplicate completion
+25,Arianna Lopes,BLS - Clinical Staff,Duplicate completion
+27,Anastasia Newman,BLS - Clinical Staff,Duplicate completion
+28,Olivia Orr,BLS - Clinical Staff,Duplicate completion
+29,Chinar Parikh,BLS - Clinical Staff,Duplicate completion
+30,Sem Parma,BLS - Clinical Staff,No completion date
+34,Andrew Steeden,BLS - Clinical Staff,Duplicate completion
+35,Selina Begum,BLS e-learning,No completion date
+36,Anna Cantlay,BLS e-learning,Duplicate completion
+37,Hunter Chervenitski,BLS e-learning,Duplicate completion
+38,Elaine Cruz,BLS e-learning,Duplicate completion
+39,Hana Damirji,BLS e-learning,No completion date
+40,Nicola Darwent,BLS e-learning,Duplicate completion
+41,Jan Du Plessis,BLS e-learning,Duplicate completion
+42,Helen Fitzpatrick,BLS e-learning,No completion date
+43,Siamma Hameed,BLS e-learning,Duplicate completion
+44,Shuman Hussein,BLS e-learning,No completion date
+45,Sally James,BLS e-learning,No completion date
+46,Tracy Kennedy,BLS e-learning,No completion date
+47,Rebecca Logan,BLS e-learning,No completion date
+48,Joy Mark,BLS e-learning,Duplicate completion
+50,Zoe Murfitt,BLS e-learning,Duplicate completion
+51,Olivia Orr,BLS e-learning,Duplicate completion
+52,Chinar Parikh,BLS e-learning,No completion date
+53,Sem Parma,BLS e-learning,Duplicate completion
+54,Ceylon Reid,BLS e-learning,No completion date
+55,Isabella Soto-Vasquez,BLS e-learning,No completion date
+56,Andrew Steeden,BLS e-learning,No completion date
+57,Joanna Ulawska,BLS e-learning,No completion date
+58,Jasmin Begum,Cervical smear taker certs,No completion date
+59,Sophie Barlow,Chaperones and Consent,Duplicate completion
+60,Rosa Barnard,Chaperones and Consent,No completion date
+61,Jasmin Begum,Chaperones and Consent,Duplicate completion
+62,Hunter Chervenitski,Chaperones and Consent,Duplicate completion
+63,Elaine Cruz,Chaperones and Consent,No completion date
+64,Hana Damirji,Chaperones and Consent,No completion date
+65,Junaid Dost,Chaperones and Consent,Duplicate completion
+66,Jan Du Plessis,Chaperones and Consent,Duplicate completion
+67,Helen Fitzpatrick,Chaperones and Consent,Duplicate completion
+68,Siamma Hameed,Chaperones and Consent,Duplicate completion
+70,Victoria Hughes,Chaperones and Consent,No completion date
+71,Sally James,Chaperones and Consent,Duplicate completion
+72,Tracy Kennedy,Chaperones and Consent,Duplicate completion
+73,Rebecca Logan,Chaperones and Consent,Duplicate completion
+74,Joy Mark,Chaperones and Consent,Duplicate completion
+75,Sheldon McKenzie,Chaperones and Consent,No completion date
+76,Dr Charlotte Moon,Chaperones and Consent,No completion date
+77,Zoe Murfitt,Chaperones and Consent,Duplicate completion
+78,Anastasia Newman,Chaperones and Consent,No completion date
+79,Olivia Orr,Chaperones and Consent,Duplicate completion
+80,Chinar Parikh,Chaperones and Consent,No completion date
+81,Sem Parma,Chaperones and Consent,Duplicate completion
+82,Rinku Patel,Chaperones and Consent,Duplicate completion
+83,Ceylon Reid,Chaperones and Consent,Duplicate completion
+86,Joanna Ulawska,Chaperones and Consent,Duplicate completion
+87,Sophie Barlow,Conflict Resolution,Duplicate completion
+88,Rosa Barnard,Conflict Resolution,No completion date
+89,Jenny Bedford,Conflict Resolution,Duplicate completion
+90,Jasmin Begum,Conflict Resolution,Duplicate completion
+91,Selina Begum,Conflict Resolution,Duplicate completion
+92,Anna Cantlay,Conflict Resolution,Duplicate completion
+93,Hunter Chervenitski,Conflict Resolution,Duplicate completion
+94,Elaine Cruz,Conflict Resolution,Duplicate completion
+95,Hana Damirji,Conflict Resolution,Duplicate completion
+96,Nicola Darwent,Conflict Resolution,Duplicate completion
+97,Jan Du Plessis,Conflict Resolution,Duplicate completion
+98,Helen Fitzpatrick,Conflict Resolution,Duplicate completion
+99,Siamma Hameed,Conflict Resolution,Duplicate completion
+100,Victoria Hughes,Conflict Resolution,No completion date
+101,Shuman Hussein,Conflict Resolution,Duplicate completion
+102,Sally James,Conflict Resolution,Duplicate completion
+103,Rebecca Logan,Conflict Resolution,Duplicate completion
+104,Arianna Lopes,Conflict Resolution,Duplicate completion
+105,Joy Mark,Conflict Resolution,Duplicate completion
+106,Sheldon McKenzie,Conflict Resolution,No completion date
+108,Zoe Murfitt,Conflict Resolution,Duplicate completion
+109,Anastasia Newman,Conflict Resolution,No completion date
+110,Olivia Orr,Conflict Resolution,Duplicate completion
+111,Chinar Parikh,Conflict Resolution,No completion date
+112,Sem Parma,Conflict Resolution,Duplicate completion
+113,Rinku Patel,Conflict Resolution,Duplicate completion
+114,Ceylon Reid,Conflict Resolution,Duplicate completion
+118,Andrew Steeden,Conflict Resolution,No completion date
+119,Joanna Ulawska,Conflict Resolution,Duplicate completion
+120,Sophie Barlow,CRM Motivational Interview training,No completion date
+121,Rosa Barnard,CRM Motivational Interview training,No completion date
+122,Jenny Bedford,CRM Motivational Interview training,Duplicate completion
+123,Jasmin Begum,CRM Motivational Interview training,No completion date
+124,Anna Cantlay,CRM Motivational Interview training,No completion date
+125,Hana Damirji,CRM Motivational Interview training,No completion date
+126,Nicola Darwent,CRM Motivational Interview training,No completion date
+127,Junaid Dost,CRM Motivational Interview training,Duplicate completion
+128,Ardit Hashani,CRM Motivational Interview training,No completion date
+129,Victoria Hughes,CRM Motivational Interview training,No completion date
+130,Shuman Hussein,CRM Motivational Interview training,No completion date
+131,Rebecca Logan,CRM Motivational Interview training,No completion date
+132,Arianna Lopes,CRM Motivational Interview training,Duplicate completion
+133,Anastasia Newman,CRM Motivational Interview training,No completion date
+134,Olivia Orr,CRM Motivational Interview training,Duplicate completion
+135,Chinar Parikh,CRM Motivational Interview training,No completion date
+136,Sem Parma,CRM Motivational Interview training,No completion date
+137,Rinku Patel,CRM Motivational Interview training,No completion date
+140,Dr Emma Standerline,CRM Motivational Interview training,No completion date
+141,Andrew Steeden,CRM Motivational Interview training,No completion date
+142,Sophie Barlow,Data Security Awareness - Level 1,Duplicate completion
+143,Rosa Barnard,Data Security Awareness - Level 1,No completion date
+144,Jenny Bedford,Data Security Awareness - Level 1,Duplicate completion
+145,Jasmin Begum,Data Security Awareness - Level 1,Duplicate completion
+146,Selina Begum,Data Security Awareness - Level 1,Duplicate completion
+147,Anna Cantlay,Data Security Awareness - Level 1,Duplicate completion
+148,Hunter Chervenitski,Data Security Awareness - Level 1,Duplicate completion
+149,Elaine Cruz,Data Security Awareness - Level 1,Duplicate completion
+150,Hana Damirji,Data Security Awareness - Level 1,Duplicate completion
+151,Nicola Darwent,Data Security Awareness - Level 1,Duplicate completion
+152,Junaid Dost,Data Security Awareness - Level 1,Duplicate completion
+153,Jan Du Plessis,Data Security Awareness - Level 1,Duplicate completion
+154,Helen Fitzpatrick,Data Security Awareness - Level 1,Duplicate completion
+155,Siamma Hameed,Data Security Awareness - Level 1,Duplicate completion
+157,Victoria Hughes,Data Security Awareness - Level 1,No completion date
+158,Shuman Hussein,Data Security Awareness - Level 1,Duplicate completion
+159,Sally James,Data Security Awareness - Level 1,Duplicate completion
+160,Tracy Kennedy,Data Security Awareness - Level 1,Duplicate completion
+161,Rebecca Logan,Data Security Awareness - Level 1,Duplicate completion
+162,Arianna Lopes,Data Security Awareness - Level 1,Duplicate completion
+163,Joy Mark,Data Security Awareness - Level 1,Duplicate completion
+166,Zoe Murfitt,Data Security Awareness - Level 1,Duplicate completion
+167,Anastasia Newman,Data Security Awareness - Level 1,No completion date
+168,Olivia Orr,Data Security Awareness - Level 1,Duplicate completion
+169,Chinar Parikh,Data Security Awareness - Level 1,No completion date
+170,Sem Parma,Data Security Awareness - Level 1,Duplicate completion
+171,Rinku Patel,Data Security Awareness - Level 1,Duplicate completion
+172,Ceylon Reid,Data Security Awareness - Level 1,Duplicate completion
+176,Andrew Steeden,Data Security Awareness - Level 1,Duplicate completion
+177,Joanna Ulawska,Data Security Awareness - Level 1,Duplicate completion
+178,Sophie Barlow,"Equality, Diversity and Human Rights",Duplicate completion
+179,Rosa Barnard,"Equality, Diversity and Human Rights",No completion date
+180,Jenny Bedford,"Equality, Diversity and Human Rights",Duplicate completion
+181,Jasmin Begum,"Equality, Diversity and Human Rights",No completion date
+182,Selina Begum,"Equality, Diversity and Human Rights",Duplicate completion
+183,Anna Cantlay,"Equality, Diversity and Human Rights",Duplicate completion
+184,Hunter Chervenitski,"Equality, Diversity and Human Rights",Duplicate completion
+185,Elaine Cruz,"Equality, Diversity and Human Rights",Duplicate completion
+186,Hana Damirji,"Equality, Diversity and Human Rights",Duplicate completion
+187,Nicola Darwent,"Equality, Diversity and Human Rights",Duplicate completion
+188,Junaid Dost,"Equality, Diversity and Human Rights",Duplicate completion
+189,Jan Du Plessis,"Equality, Diversity and Human Rights",Duplicate completion
+190,Helen Fitzpatrick,"Equality, Diversity and Human Rights",Duplicate completion
+191,Siamma Hameed,"Equality, Diversity and Human Rights",Duplicate completion
+193,Victoria Hughes,"Equality, Diversity and Human Rights",No completion date
+194,Shuman Hussein,"Equality, Diversity and Human Rights",Duplicate completion
+195,Sally James,"Equality, Diversity and Human Rights",Duplicate completion
+196,Tracy Kennedy,"Equality, Diversity and Human Rights",Duplicate completion
+197,Rebecca Logan,"Equality, Diversity and Human Rights",Duplicate completion
+198,Arianna Lopes,"Equality, Diversity and Human Rights",Duplicate completion
+199,Joy Mark,"Equality, Diversity and Human Rights",Duplicate completion
+200,Sheldon McKenzie,"Equality, Diversity and Human Rights",No completion date
+202,Zoe Murfitt,"Equality, Diversity and Human Rights",Duplicate completion
+203,Anastasia Newman,"Equality, Diversity and Human Rights",No completion date
+204,Olivia Orr,"Equality, Diversity and Human Rights",Duplicate completion
+205,Chinar Parikh,"Equality, Diversity and Human Rights",No completion date
+206,Sem Parma,"Equality, Diversity and Human Rights",Duplicate completion
+207,Rinku Patel,"Equality, Diversity and Human Rights",Duplicate completion
+208,Ceylon Reid,"Equality, Diversity and Human Rights",Duplicate completion
+212,Andrew Steeden,"Equality, Diversity and Human Rights",No completion date
+213,Joanna Ulawska,"Equality, Diversity and Human Rights",Duplicate completion
+214,Sophie Barlow,Fire Safety,Duplicate completion
+215,Rosa Barnard,Fire Safety,No completion date
+216,Jenny Bedford,Fire Safety,Duplicate completion
+217,Jasmin Begum,Fire Safety,Duplicate completion
+218,Selina Begum,Fire Safety,Duplicate completion
+219,Anna Cantlay,Fire Safety,Duplicate completion
+220,Hunter Chervenitski,Fire Safety,Duplicate completion
+221,Elaine Cruz,Fire Safety,Duplicate completion
+222,Hana Damirji,Fire Safety,Duplicate completion
+223,Nicola Darwent,Fire Safety,Duplicate completion
+224,Junaid Dost,Fire Safety,Duplicate completion
+225,Jan Du Plessis,Fire Safety,Duplicate completion
+226,Helen Fitzpatrick,Fire Safety,Duplicate completion
+227,Siamma Hameed,Fire Safety,Duplicate completion
+229,Victoria Hughes,Fire Safety,No completion date
+230,Shuman Hussein,Fire Safety,Duplicate completion
+231,Sally James,Fire Safety,Duplicate completion
+232,Tracy Kennedy,Fire Safety,Duplicate completion
+233,Rebecca Logan,Fire Safety,Duplicate completion
+234,Arianna Lopes,Fire Safety,Duplicate completion
+235,Joy Mark,Fire Safety,Duplicate completion
+238,Zoe Murfitt,Fire Safety,Duplicate completion
+239,Anastasia Newman,Fire Safety,No completion date
+240,Olivia Orr,Fire Safety,Duplicate completion
+241,Chinar Parikh,Fire Safety,No completion date
+242,Sem Parma,Fire Safety,Duplicate completion
+243,Rinku Patel,Fire Safety,Duplicate completion
+244,Ceylon Reid,Fire Safety,Duplicate completion
+248,Andrew Steeden,Fire Safety,No completion date
+249,Joanna Ulawska,Fire Safety,Duplicate completion
+250,Sophie Barlow,"Health, Safety and Welfare - Level 1",Duplicate completion
+251,Rosa Barnard,"Health, Safety and Welfare - Level 1",No completion date
+252,Jenny Bedford,"Health, Safety and Welfare - Level 1",Duplicate completion
+253,Jasmin Begum,"Health, Safety and Welfare - Level 1",Duplicate completion
+254,Selina Begum,"Health, Safety and Welfare - Level 1",Duplicate completion
+255,Anna Cantlay,"Health, Safety and Welfare - Level 1",Duplicate completion
+256,Hunter Chervenitski,"Health, Safety and Welfare - Level 1",Duplicate completion
+257,Elaine Cruz,"Health, Safety and Welfare - Level 1",Duplicate completion
+258,Hana Damirji,"Health, Safety and Welfare - Level 1",Duplicate completion
+259,Nicola Darwent,"Health, Safety and Welfare - Level 1",Duplicate completion
+260,Junaid Dost,"Health, Safety and Welfare - Level 1",Duplicate completion
+261,Jan Du Plessis,"Health, Safety and Welfare - Level 1",Duplicate completion
+262,Helen Fitzpatrick,"Health, Safety and Welfare - Level 1",Duplicate completion
+263,Siamma Hameed,"Health, Safety and Welfare - Level 1",Duplicate completion
+265,Victoria Hughes,"Health, Safety and Welfare - Level 1",No completion date
+266,Shuman Hussein,"Health, Safety and Welfare - Level 1",Duplicate completion
+267,Sally James,"Health, Safety and Welfare - Level 1",Duplicate completion
+268,Tracy Kennedy,"Health, Safety and Welfare - Level 1",Duplicate completion
+269,Rebecca Logan,"Health, Safety and Welfare - Level 1",Duplicate completion
+270,Arianna Lopes,"Health, Safety and Welfare - Level 1",Duplicate completion
+271,Joy Mark,"Health, Safety and Welfare - Level 1",Duplicate completion
+274,Zoe Murfitt,"Health, Safety and Welfare - Level 1",Duplicate completion
+275,Anastasia Newman,"Health, Safety and Welfare - Level 1",No completion date
+276,Olivia Orr,"Health, Safety and Welfare - Level 1",Duplicate completion
+277,Chinar Parikh,"Health, Safety and Welfare - Level 1",No completion date
+278,Sem Parma,"Health, Safety and Welfare - Level 1",Duplicate completion
+279,Rinku Patel,"Health, Safety and Welfare - Level 1",Duplicate completion
+280,Ceylon Reid,"Health, Safety and Welfare - Level 1",No completion date
+284,Andrew Steeden,"Health, Safety and Welfare - Level 1",Duplicate completion
+285,Joanna Ulawska,"Health, Safety and Welfare - Level 1",Duplicate completion
+286,Junaid Dost,Immunisations,Course not found or ambiguous
+287,Isabella Soto-Vasquez,Inactivated flu vaccines:self-assessment,Course not found or ambiguous
+288,Jenny Bedford,Infection Prevention and Control,Duplicate completion
+289,Jasmin Begum,Infection Prevention and Control,Duplicate completion
+290,Selina Begum,Infection Prevention and Control,Duplicate completion
+291,Anna Cantlay,Infection Prevention and Control,Duplicate completion
+292,Hunter Chervenitski,Infection Prevention and Control,Duplicate completion
+293,Elaine Cruz,Infection Prevention and Control,Duplicate completion
+294,Hana Damirji,Infection Prevention and Control,Duplicate completion
+295,Nicola Darwent,Infection Prevention and Control,Duplicate completion
+296,Junaid Dost,Infection Prevention and Control,Duplicate completion
+297,Jan Du Plessis,Infection Prevention and Control,Duplicate completion
+298,Helen Fitzpatrick,Infection Prevention and Control,Duplicate completion
+299,Siamma Hameed,Infection Prevention and Control,Duplicate completion
+301,Shuman Hussein,Infection Prevention and Control,Duplicate completion
+302,Sally James,Infection Prevention and Control,No completion date
+303,Tracy Kennedy,Infection Prevention and Control,Duplicate completion
+304,Arianna Lopes,Infection Prevention and Control,Duplicate completion
+305,Joy Mark,Infection Prevention and Control,Duplicate completion
+308,Zoe Murfitt,Infection Prevention and Control,Duplicate completion
+309,Olivia Orr,Infection Prevention and Control,Duplicate completion
+310,Sem Parma,Infection Prevention and Control,Duplicate completion
+311,Rinku Patel,Infection Prevention and Control,Duplicate completion
+312,Ceylon Reid,Infection Prevention and Control,Duplicate completion
+316,Andrew Steeden,Infection Prevention and Control,No completion date
+317,Joanna Ulawska,Infection Prevention and Control,Duplicate completion
+318,Isabella Soto-Vasquez,Live flu vaccine: self-assessment,Course not found or ambiguous
+319,Sophie Barlow,mental capacity act,Duplicate completion
+320,Rosa Barnard,mental capacity act,No completion date
+321,Jasmin Begum,mental capacity act,Duplicate completion
+322,Anna Cantlay,mental capacity act,Duplicate completion
+323,Hana Damirji,mental capacity act,Duplicate completion
+324,Victoria Hughes,mental capacity act,No completion date
+325,Shuman Hussein,mental capacity act,No completion date
+326,Rebecca Logan,mental capacity act,No completion date
+327,Dr Charlotte Moon,mental capacity act,No completion date
+328,Anastasia Newman,mental capacity act,No completion date
+329,Olivia Orr,mental capacity act,Duplicate completion
+330,Chinar Parikh,mental capacity act,No completion date
+331,Sem Parma,mental capacity act,Duplicate completion
+332,Rinku Patel,mental capacity act,Duplicate completion
+334,Anna Cantlay,Minor surgery accreditation,Duplicate completion
+335,Shuman Hussein,Minor surgery accreditation,Duplicate completion
+336,Andrew Steeden,Minor surgery accreditation,Duplicate completion
+337,Sophie Barlow,Moving and Handling,Duplicate completion
+338,Rosa Barnard,Moving and Handling,No completion date
+339,Jenny Bedford,Moving and Handling,Duplicate completion
+340,Jasmin Begum,Moving and Handling,Duplicate completion
+341,Selina Begum,Moving and Handling,Duplicate completion
+342,Anna Cantlay,Moving and Handling,Duplicate completion
+343,Hunter Chervenitski,Moving and Handling,Duplicate completion
+344,Elaine Cruz,Moving and Handling,Duplicate completion
+345,Hana Damirji,Moving and Handling,Duplicate completion
+346,Nicola Darwent,Moving and Handling,Duplicate completion
+347,Junaid Dost,Moving and Handling,Duplicate completion
+348,Jan Du Plessis,Moving and Handling,Duplicate completion
+349,Helen Fitzpatrick,Moving and Handling,Duplicate completion
+350,Siamma Hameed,Moving and Handling,Duplicate completion
+352,Victoria Hughes,Moving and Handling,No completion date
+353,Shuman Hussein,Moving and Handling,Duplicate completion
+354,Sally James,Moving and Handling,Duplicate completion
+355,Tracy Kennedy,Moving and Handling,Duplicate completion
+356,Arianna Lopes,Moving and Handling,Duplicate completion
+357,Joy Mark,Moving and Handling,Duplicate completion
+360,Zoe Murfitt,Moving and Handling,Duplicate completion
+361,Anastasia Newman,Moving and Handling,No completion date
+362,Olivia Orr,Moving and Handling,Duplicate completion
+363,Chinar Parikh,Moving and Handling,No completion date
+364,Sem Parma,Moving and Handling,Duplicate completion
+365,Rinku Patel,Moving and Handling,Duplicate completion
+366,Ceylon Reid,Moving and Handling,Duplicate completion
+370,Andrew Steeden,Moving and Handling,Duplicate completion
+371,Joanna Ulawska,Moving and Handling,Duplicate completion
+372,Sophie Barlow,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),Duplicate completion
+373,Rosa Barnard,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),No completion date
+374,Jenny Bedford,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),Duplicate completion
+375,Anna Cantlay,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),Duplicate completion
+376,Hana Damirji,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),No completion date
+377,Nicola Darwent,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),Duplicate completion
+378,Junaid Dost,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),No completion date
+379,Victoria Hughes,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),No completion date
+380,Shuman Hussein,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),No completion date
+381,Rebecca Logan,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),Duplicate completion
+382,Arianna Lopes,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),Duplicate completion
+383,Dr Charlotte Moon,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),No completion date
+384,Anastasia Newman,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),No completion date
+385,Olivia Orr,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),No completion date
+386,Chinar Parikh,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),No completion date
+387,Sem Parma,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),No completion date
+389,Isabella Soto-Vasquez,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),No completion date
+390,Dr Emma Standerline,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),No completion date
+391,Andrew Steeden,Oliver McGowan Learning Disability and Autism Tier 1 (f2f one day course),No completion date
+392,Sophie Barlow,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+393,Rosa Barnard,Oliver McGowan Learning Disability and Autism Tier 2,No completion date
+394,Jenny Bedford,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+395,Jasmin Begum,Oliver McGowan Learning Disability and Autism Tier 2,No completion date
+396,Selina Begum,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+397,Anna Cantlay,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+398,Hunter Chervenitski,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+399,Elaine Cruz,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+400,Hana Damirji,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+401,Nicola Darwent,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+402,Junaid Dost,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+403,Jan Du Plessis,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+404,Helen Fitzpatrick,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+405,Siamma Hameed,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+407,Victoria Hughes,Oliver McGowan Learning Disability and Autism Tier 2,No completion date
+408,Shuman Hussein,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+409,Sally James,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+410,Tracy Kennedy,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+411,Rebecca Logan,Oliver McGowan Learning Disability and Autism Tier 2,No completion date
+412,Arianna Lopes,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+413,Joy Mark,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+416,Zoe Murfitt,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+417,Anastasia Newman,Oliver McGowan Learning Disability and Autism Tier 2,No completion date
+418,Olivia Orr,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+419,Chinar Parikh,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+420,Sem Parma,Oliver McGowan Learning Disability and Autism Tier 2,No completion date
+421,Rinku Patel,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+422,Ceylon Reid,Oliver McGowan Learning Disability and Autism Tier 2,No completion date
+426,Andrew Steeden,Oliver McGowan Learning Disability and Autism Tier 2,No completion date
+427,Joanna Ulawska,Oliver McGowan Learning Disability and Autism Tier 2,Duplicate completion
+428,Isabella Soto-Vasquez,Other Nurse Certificates,Course not found or ambiguous
+429,Rosa Barnard,Preventing Radicalisation - Basic Prevent Awareness,No completion date
+430,Jenny Bedford,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+431,Jasmin Begum,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+432,Selina Begum,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+433,Anna Cantlay,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+434,Hunter Chervenitski,Preventing Radicalisation - Basic Prevent Awareness,No completion date
+435,Elaine Cruz,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+436,Hana Damirji,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+437,Nicola Darwent,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+438,Jan Du Plessis,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+439,Helen Fitzpatrick,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+440,Siamma Hameed,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+442,Victoria Hughes,Preventing Radicalisation - Basic Prevent Awareness,No completion date
+443,Shuman Hussein,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+444,Sally James,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+445,Tracy Kennedy,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+446,Rebecca Logan,Preventing Radicalisation - Basic Prevent Awareness,No completion date
+447,Arianna Lopes,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+448,Joy Mark,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+449,Sheldon McKenzie,Preventing Radicalisation - Basic Prevent Awareness,No completion date
+451,Zoe Murfitt,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+452,Chinar Parikh,Preventing Radicalisation - Basic Prevent Awareness,No completion date
+453,Sem Parma,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+454,Rinku Patel,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+455,Ceylon Reid,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+459,Andrew Steeden,Preventing Radicalisation - Basic Prevent Awareness,No completion date
+460,Joanna Ulawska,Preventing Radicalisation - Basic Prevent Awareness,Duplicate completion
+461,Selina Begum,Resus,Course not found or ambiguous
+462,Anna Cantlay,Resus,Course not found or ambiguous
+463,Hunter Chervenitski,Resus,Course not found or ambiguous
+464,Hana Damirji,Resus,Course not found or ambiguous
+465,Helen Fitzpatrick,Resus,Course not found or ambiguous
+466,Ardit Hashani,Resus,Course not found or ambiguous
+467,Sally James,Resus,Course not found or ambiguous
+468,Rinku Patel,Resus,Course not found or ambiguous
+469,Matthew James Sliney,Resus,Course not found or ambiguous
+470,Andrew Steeden,Resus,Course not found or ambiguous
+471,Jasmin Begum,Safeguarding Adults - Level 1,Duplicate completion
+472,Selina Begum,Safeguarding Adults - Level 1,Duplicate completion
+473,Hunter Chervenitski,Safeguarding Adults - Level 1,Duplicate completion
+474,Elaine Cruz,Safeguarding Adults - Level 1,No completion date
+475,Hana Damirji,Safeguarding Adults - Level 1,Duplicate completion
+476,Helen Fitzpatrick,Safeguarding Adults - Level 1,Duplicate completion
+477,Siamma Hameed,Safeguarding Adults - Level 1,No completion date
+479,Sally James,Safeguarding Adults - Level 1,Duplicate completion
+480,Tracy Kennedy,Safeguarding Adults - Level 1,Duplicate completion
+481,Joy Mark,Safeguarding Adults - Level 1,Duplicate completion
+482,Zoe Murfitt,Safeguarding Adults - Level 1,Duplicate completion
+483,Rinku Patel,Safeguarding Adults - Level 1,Duplicate completion
+484,Ceylon Reid,Safeguarding Adults - Level 1,Duplicate completion
+485,Jasmin Begum,Safeguarding Adults - Level 2,Duplicate completion
+486,Selina Begum,Safeguarding Adults - Level 2,Duplicate completion
+487,Hunter Chervenitski,Safeguarding Adults - Level 2,Duplicate completion
+488,Hana Damirji,Safeguarding Adults - Level 2,Duplicate completion
+489,Junaid Dost,Safeguarding Adults - Level 2,Duplicate completion
+490,Jan Du Plessis,Safeguarding Adults - Level 2,Duplicate completion
+492,Sally James,Safeguarding Adults - Level 2,Duplicate completion
+495,Zoe Murfitt,Safeguarding Adults - Level 2,Duplicate completion
+496,Rinku Patel,Safeguarding Adults - Level 2,Duplicate completion
+498,Joanna Ulawska,Safeguarding Adults - Level 2,Duplicate completion
+499,Sophie Barlow,Safeguarding Adults - Level 3,Duplicate completion
+500,Rosa Barnard,Safeguarding Adults - Level 3,No completion date
+501,Jenny Bedford,Safeguarding Adults - Level 3,Duplicate completion
+502,Anna Cantlay,Safeguarding Adults - Level 3,Duplicate completion
+503,Hana Damirji,Safeguarding Adults - Level 3,Duplicate completion
+504,Nicola Darwent,Safeguarding Adults - Level 3,Duplicate completion
+505,Junaid Dost,Safeguarding Adults - Level 3,Duplicate completion
+506,Victoria Hughes,Safeguarding Adults - Level 3,No completion date
+507,Shuman Hussein,Safeguarding Adults - Level 3,Duplicate completion
+508,Rebecca Logan,Safeguarding Adults - Level 3,Duplicate completion
+509,Arianna Lopes,Safeguarding Adults - Level 3,Duplicate completion
+511,Anastasia Newman,Safeguarding Adults - Level 3,No completion date
+512,Olivia Orr,Safeguarding Adults - Level 3,Duplicate completion
+513,Chinar Parikh,Safeguarding Adults - Level 3,Duplicate completion
+514,Sem Parma,Safeguarding Adults - Level 3,Duplicate completion
+516,Isabella Soto-Vasquez,Safeguarding Adults - Level 3,No completion date
+518,Andrew Steeden,Safeguarding Adults - Level 3,Duplicate completion
+519,Jasmin Begum,Safeguarding Children - Level 1,Duplicate completion
+520,Hunter Chervenitski,Safeguarding Children - Level 1,Duplicate completion
+521,Elaine Cruz,Safeguarding Children - Level 1,No completion date
+522,Hana Damirji,Safeguarding Children - Level 1,Duplicate completion
+523,Siamma Hameed,Safeguarding Children - Level 1,No completion date
+525,Sally James,Safeguarding Children - Level 1,Duplicate completion
+526,Tracy Kennedy,Safeguarding Children - Level 1,Duplicate completion
+527,Joy Mark,Safeguarding Children - Level 1,Duplicate completion
+528,Zoe Murfitt,Safeguarding Children - Level 1,Duplicate completion
+529,Rinku Patel,Safeguarding Children - Level 1,Duplicate completion
+530,Ceylon Reid,Safeguarding Children - Level 1,Duplicate completion
+531,Jasmin Begum,Safeguarding Children - Level 2,Duplicate completion
+532,Selina Begum,Safeguarding Children - Level 2,Duplicate completion
+533,Hunter Chervenitski,Safeguarding Children - Level 2,Duplicate completion
+534,Hana Damirji,Safeguarding Children - Level 2,Duplicate completion
+536,Sally James,Safeguarding Children - Level 2,Duplicate completion
+539,Zoe Murfitt,Safeguarding Children - Level 2,Duplicate completion
+540,Rinku Patel,Safeguarding Children - Level 2,Duplicate completion
+542,Joanna Ulawska,Safeguarding Children - Level 2,Duplicate completion
+543,Sophie Barlow,Safeguarding Children - Level 3,Duplicate completion
+544,Rosa Barnard,Safeguarding Children - Level 3,No completion date
+545,Jenny Bedford,Safeguarding Children - Level 3,Duplicate completion
+546,Anna Cantlay,Safeguarding Children - Level 3,Duplicate completion
+547,Hana Damirji,Safeguarding Children - Level 3,Duplicate completion
+548,Nicola Darwent,Safeguarding Children - Level 3,Duplicate completion
+549,Junaid Dost,Safeguarding Children - Level 3,Duplicate completion
+550,Victoria Hughes,Safeguarding Children - Level 3,No completion date
+551,Shuman Hussein,Safeguarding Children - Level 3,Duplicate completion
+552,Rebecca Logan,Safeguarding Children - Level 3,Duplicate completion
+553,Arianna Lopes,Safeguarding Children - Level 3,Duplicate completion
+555,Anastasia Newman,Safeguarding Children - Level 3,No completion date
+556,Olivia Orr,Safeguarding Children - Level 3,No completion date
+557,Chinar Parikh,Safeguarding Children - Level 3,Duplicate completion
+558,Sem Parma,Safeguarding Children - Level 3,Duplicate completion
+562,Andrew Steeden,Safeguarding Children - Level 3,Duplicate completion
+563,Sophie Barlow,Sepsis 2 - Adult Sepsis,Duplicate completion
+564,Rosa Barnard,Sepsis 2 - Adult Sepsis,No completion date
+565,Jenny Bedford,Sepsis 2 - Adult Sepsis,Duplicate completion
+566,Hana Damirji,Sepsis 2 - Adult Sepsis,Duplicate completion
+567,Nicola Darwent,Sepsis 2 - Adult Sepsis,No completion date
+568,Junaid Dost,Sepsis 2 - Adult Sepsis,Duplicate completion
+570,Victoria Hughes,Sepsis 2 - Adult Sepsis,No completion date
+571,Shuman Hussein,Sepsis 2 - Adult Sepsis,No completion date
+572,Arianna Lopes,Sepsis 2 - Adult Sepsis,No completion date
+573,Dr Charlotte Moon,Sepsis 2 - Adult Sepsis,No completion date
+574,Anastasia Newman,Sepsis 2 - Adult Sepsis,No completion date
+575,Olivia Orr,Sepsis 2 - Adult Sepsis,Duplicate completion
+576,Chinar Parikh,Sepsis 2 - Adult Sepsis,No completion date
+577,Sem Parma,Sepsis 2 - Adult Sepsis,No completion date
+578,Rinku Patel,Sepsis 2 - Adult Sepsis,Duplicate completion
+581,Andrew Steeden,Sepsis 2 - Adult Sepsis,No completion date
+582,Sophie Barlow,Sepsis 3 - Childhood sepsis,No completion date
+583,Rosa Barnard,Sepsis 3 - Childhood sepsis,No completion date
+584,Jenny Bedford,Sepsis 3 - Childhood sepsis,Duplicate completion
+585,Hana Damirji,Sepsis 3 - Childhood sepsis,Duplicate completion
+586,Nicola Darwent,Sepsis 3 - Childhood sepsis,No completion date
+587,Junaid Dost,Sepsis 3 - Childhood sepsis,Duplicate completion
+588,Victoria Hughes,Sepsis 3 - Childhood sepsis,No completion date
+589,Rebecca Logan,Sepsis 3 - Childhood sepsis,No completion date
+590,Arianna Lopes,Sepsis 3 - Childhood sepsis,Duplicate completion
+591,Dr Charlotte Moon,Sepsis 3 - Childhood sepsis,No completion date
+592,Anastasia Newman,Sepsis 3 - Childhood sepsis,No completion date
+593,Olivia Orr,Sepsis 3 - Childhood sepsis,Duplicate completion
+594,Chinar Parikh,Sepsis 3 - Childhood sepsis,No completion date
+595,Sem Parma,Sepsis 3 - Childhood sepsis,No completion date
+596,Rinku Patel,Sepsis 3 - Childhood sepsis,Duplicate completion
+599,Andrew Steeden,Sepsis 3 - Childhood sepsis,No completion date
+600,Sophie Barlow,Sepsis Awareness - Level 1,No completion date
+601,Rosa Barnard,Sepsis Awareness - Level 1,No completion date
+602,Jenny Bedford,Sepsis Awareness - Level 1,Duplicate completion
+603,Anna Cantlay,Sepsis Awareness - Level 1,Duplicate completion
+604,Elaine Cruz,Sepsis Awareness - Level 1,No completion date
+605,Nicola Darwent,Sepsis Awareness - Level 1,Duplicate completion
+606,Junaid Dost,Sepsis Awareness - Level 1,Duplicate completion
+607,Jan Du Plessis,Sepsis Awareness - Level 1,Duplicate completion
+608,Siamma Hameed,Sepsis Awareness - Level 1,Duplicate completion
+610,Victoria Hughes,Sepsis Awareness - Level 1,No completion date
+611,Shuman Hussein,Sepsis Awareness - Level 1,Duplicate completion
+612,Tracy Kennedy,Sepsis Awareness - Level 1,Duplicate completion
+613,Rebecca Logan,Sepsis Awareness - Level 1,No completion date
+614,Arianna Lopes,Sepsis Awareness - Level 1,No completion date
+615,Joy Mark,Sepsis Awareness - Level 1,Duplicate completion
+616,Sheldon McKenzie,Sepsis Awareness - Level 1,No completion date
+617,Dr Charlotte Moon,Sepsis Awareness - Level 1,No completion date
+618,Anastasia Newman,Sepsis Awareness - Level 1,No completion date
+619,Olivia Orr,Sepsis Awareness - Level 1,No completion date
+620,Sem Parma,Sepsis Awareness - Level 1,No completion date
+621,Rinku Patel,Sepsis Awareness - Level 1,Duplicate completion
+622,Ceylon Reid,Sepsis Awareness - Level 1,No completion date
+623,Isabella Soto-Vasquez,Sepsis Awareness - Level 1,No completion date
+625,Andrew Steeden,Sepsis Awareness - Level 1,No completion date
+626,Sophie Barlow,Understanding sexual misconduct in the workplace,Duplicate completion
+627,Rosa Barnard,Understanding sexual misconduct in the workplace,No completion date
+628,Jenny Bedford,Understanding sexual misconduct in the workplace,Duplicate completion
+629,Jasmin Begum,Understanding sexual misconduct in the workplace,No completion date
+630,Selina Begum,Understanding sexual misconduct in the workplace,No completion date
+631,Anna Cantlay,Understanding sexual misconduct in the workplace,Duplicate completion
+632,Hunter Chervenitski,Understanding sexual misconduct in the workplace,Duplicate completion
+633,Elaine Cruz,Understanding sexual misconduct in the workplace,No completion date
+634,Hana Damirji,Understanding sexual misconduct in the workplace,No completion date
+635,Nicola Darwent,Understanding sexual misconduct in the workplace,No completion date
+636,Junaid Dost,Understanding sexual misconduct in the workplace,Duplicate completion
+637,Jan Du Plessis,Understanding sexual misconduct in the workplace,No completion date
+638,Helen Fitzpatrick,Understanding sexual misconduct in the workplace,Duplicate completion
+639,Siamma Hameed,Understanding sexual misconduct in the workplace,Duplicate completion
+640,Ardit Hashani,Understanding sexual misconduct in the workplace,No completion date
+641,Victoria Hughes,Understanding sexual misconduct in the workplace,No completion date
+642,Shuman Hussein,Understanding sexual misconduct in the workplace,No completion date
+643,Sally James,Understanding sexual misconduct in the workplace,No completion date
+644,Tracy Kennedy,Understanding sexual misconduct in the workplace,No completion date
+645,Rebecca Logan,Understanding sexual misconduct in the workplace,Duplicate completion
+646,Arianna Lopes,Understanding sexual misconduct in the workplace,Duplicate completion
+647,Joy Mark,Understanding sexual misconduct in the workplace,No completion date
+648,Sheldon McKenzie,Understanding sexual misconduct in the workplace,No completion date
+649,Dr Charlotte Moon,Understanding sexual misconduct in the workplace,No completion date
+650,Zoe Murfitt,Understanding sexual misconduct in the workplace,Duplicate completion
+651,Anastasia Newman,Understanding sexual misconduct in the workplace,No completion date
+652,Olivia Orr,Understanding sexual misconduct in the workplace,No completion date
+653,Chinar Parikh,Understanding sexual misconduct in the workplace,No completion date
+654,Sem Parma,Understanding sexual misconduct in the workplace,No completion date
+655,Rinku Patel,Understanding sexual misconduct in the workplace,No completion date
+656,Ceylon Reid,Understanding sexual misconduct in the workplace,Duplicate completion
+658,Isabella Soto-Vasquez,Understanding sexual misconduct in the workplace,No completion date
+659,Dr Emma Standerline,Understanding sexual misconduct in the workplace,No completion date
+660,Andrew Steeden,Understanding sexual misconduct in the workplace,No completion date
+661,Joanna Ulawska,Understanding sexual misconduct in the workplace,No completion date

@@ -7,12 +7,17 @@ st.title("Mandatory training list")
 st.caption("Each row is a required course for an active staff member. Missing completion records appear as Not completed.")
 rows = training_view_data()
 filtered = filter_training(rows, include_status=True)
-metrics = st.columns(4)
+metrics = st.columns(5)
 for column, label, value in zip(
     metrics, ["Required items", "Overdue", "Not completed", "Due soon"],
     [len(filtered), *(int(filtered["Status"].eq(status).sum()) for status in STATUSES[:3])],
 ):
     column.metric(label, value)
+completed = int(filtered["Status"].isin(["Valid", "Due soon"]).sum())
+metrics[4].metric(
+    "Training completion", f"{completed / len(filtered):.1%}" if len(filtered) else "—",
+    help="Valid and due-soon items divided by required items in the current filtered view.",
+)
 
 if filtered.empty:
     st.info("No training items match these filters.")

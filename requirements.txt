@@ -1,5 +1,8 @@
-streamlit[pdf]
+streamlit[pdf]>=1.60
 pandas
 notionhelper
 rapidfuzz
 requests
+pyotp==2.9.0
+qrcode==8.2
+streamlit-shadcn-ui>=1.5.0,<=1.6.0

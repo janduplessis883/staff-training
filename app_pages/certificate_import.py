@@ -10,17 +10,29 @@ from training_data import (
     load_training, renewal_date, today_london,
 )
 from training_evidence import attach_certificate, certificate_file
+import requests
 
-st.title("Scan certificates")
+st.title(":shimmer[Scan Certificates]")
 st.caption("Extract certificates, review unmatched details, then upload to Notion.")
 app_secrets = st.secrets.get("app", {})
 with st.sidebar:
-    provider = st.selectbox("Model provider", ["Local", "OpenRouter"])
+
+    resp = requests.get(
+        "https://openrouter.ai/api/v1/models",
+        headers={"Authorization": f"Bearer {st.secrets.get('app', {}).get('OPENROUTER_API_KEY')}"}
+    ).json()
+
+    vision = [m for m in resp["data"]
+        if "image" in m.get("architecture", {}).get("input_modalities", [])
+    ]
+    model_list = [v.get("id", {}) for v in vision]
+
+
+    provider = st.selectbox("Model provider", ["Local", "OpenRouter"], index=1)
     if provider == "OpenRouter":
         base_url = app_secrets.get("OPENROUTER_API_BASE_URL", "https://openrouter.ai/api/v1")
         api_key = app_secrets.get("OPENROUTER_API_KEY", "")
-        model = st.text_input("Vision model", value=app_secrets.get(
-            "OPENROUTER_MODEL", "deepseek/deepseek-v4.1-flash-1214"), key="openrouter_model")
+        model = st.selectbox("Vision model", options=model_list, index=11, key="openrouter_model", icon=":material/router:")
         consent = st.checkbox("Send certificate images to OpenRouter", help="Images may contain staff names and dates and will be processed externally.")
         if not api_key:
             st.error("Set OPENROUTER_API_KEY in Streamlit secrets.")

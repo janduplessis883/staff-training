@@ -77,7 +77,7 @@ try:
     if extension == "pdf":
         st.pdf(data, height=750, alt="Training certificate")
     elif extension in {"png", "jpg", "jpeg"}:
-        st.image(data, caption=file["name"])
+        st.image(data, caption=file["name"], width=650)
     else:
         st.info("Preview is available for PDF, PNG and JPEG certificates.")
     st.download_button("Download certificate", data, file_name=file["name"])

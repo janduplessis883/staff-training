@@ -25,7 +25,7 @@ else:
     display = filtered.drop(columns=["Course ID"]).sort_values(["Staff", "Course"])
     st.dataframe(
         display.style.map(style_status, subset=["Status"]),
-        hide_index=True, width="stretch",
+        hide_index=True, width="stretch", height=600,
         alt="Required training by staff member, with completion and renewal status.",
         column_config={
             "Completed": st.column_config.DateColumn(format="DD/MM/YYYY"),

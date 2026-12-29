@@ -218,14 +218,14 @@ st.write({ "Staff name": fields.get("staff_name"), "Course": fields.get("course"
            "Completion date": fields.get("completion_date") })
 person_display = distinct_labels(person_labels)
 course_display = distinct_labels(course_labels)
-person_options = sorted(people, key=person_display.get)
-course_options = sorted(subjects, key=course_display.get)
+person_options = sorted(people, key=person_display.__getitem__)
+course_options = sorted(subjects, key=course_display.__getitem__)
 person = suggested_id(fields.get("staff_name"), person_labels)
 course = suggested_id(fields.get("course"), course_labels)
 person = st.selectbox("Confirm staff member", person_options, index=person_options.index(person) if person else None,
-                      format_func=person_display.get, key=f"person_{key}")
+                      format_func=person_display.__getitem__, key=f"person_{key}")
 course = st.selectbox("Confirm course", course_options, index=course_options.index(course) if course else None,
-                      format_func=course_display.get, key=f"course_{key}")
+                      format_func=course_display.__getitem__, key=f"course_{key}")
 suggested_date = as_date(fields.get("completion_date"))
 if suggested_date and not date(1900, 1, 1) <= suggested_date <= today_london():
     suggested_date = None

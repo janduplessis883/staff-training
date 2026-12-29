@@ -69,7 +69,7 @@ staff_labels = distinct_labels({
     key: f"{row.get('Name') or 'Unnamed employee'} · {row['training_cat']}"
     for key, row in people.items()
 })
-staff_id = st.selectbox("Staff member", sorted(people, key=staff_labels.get), format_func=staff_labels.get)
+staff_id = st.selectbox("Staff member", sorted(people, key=staff_labels.__getitem__), format_func=staff_labels.__getitem__)
 staff_categories = categories(people[staff_id]["training_cat"])
 required = {
     row["notion_page_id"]: row for row in courses.to_dict("records")
@@ -94,7 +94,7 @@ if outstanding_only:
 course_labels = distinct_labels({
     key: row.get("course_name") or "Unnamed course" for key, row in required.items()
 })
-course_id = st.selectbox("Course", sorted(required, key=course_labels.get), format_func=course_labels.get)
+course_id = st.selectbox("Course", sorted(required, key=course_labels.__getitem__), format_func=course_labels.__getitem__)
 course = required[course_id]
 completed = st.date_input("Completion date", value=today_london(), max_value=today_london())
 upload = st.file_uploader(

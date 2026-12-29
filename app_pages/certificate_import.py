@@ -9,6 +9,7 @@ from training_data import (
     as_date, categories,
     load_training, renewal_date, today_london,
 )
+from training_ui import distinct_labels
 from training_evidence import attach_certificate, certificate_file
 import requests
 
@@ -215,14 +216,16 @@ else:
     st.info("Review is required when staff, course or date cannot be matched uniquely.")
 st.write({ "Staff name": fields.get("staff_name"), "Course": fields.get("course"),
            "Completion date": fields.get("completion_date") })
-person_options = sorted(people, key=lambda k: person_labels[k])
-course_options = sorted(subjects, key=lambda k: course_labels[k])
+person_display = distinct_labels(person_labels)
+course_display = distinct_labels(course_labels)
+person_options = sorted(people, key=person_display.get)
+course_options = sorted(subjects, key=course_display.get)
 person = suggested_id(fields.get("staff_name"), person_labels)
 course = suggested_id(fields.get("course"), course_labels)
 person = st.selectbox("Confirm staff member", person_options, index=person_options.index(person) if person else None,
-                      format_func=person_labels.get, key=f"person_{key}")
+                      format_func=person_display.get, key=f"person_{key}")
 course = st.selectbox("Confirm course", course_options, index=course_options.index(course) if course else None,
-                      format_func=course_labels.get, key=f"course_{key}")
+                      format_func=course_display.get, key=f"course_{key}")
 suggested_date = as_date(fields.get("completion_date"))
 if suggested_date and not date(1900, 1, 1) <= suggested_date <= today_london():
     suggested_date = None

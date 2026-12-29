@@ -1,4 +1,6 @@
 """Shared controls and formatting for the training views."""
+from collections import Counter
+
 import streamlit as st
 
 from training_data import STATUSES, calculate_training, load_training, today_london
@@ -52,3 +54,16 @@ def filter_training(rows, include_status=False):
 
 def style_status(value):
     return COLOURS.get(value, "")
+
+
+def distinct_labels(labels: dict[str, str]) -> dict[str, str]:
+    """Disambiguate identical choices without changing the underlying names."""
+    counts = Counter(labels.values())
+    short = Counter((label, key[-8:]) for key, label in labels.items())
+    result = {}
+    for key, label in labels.items():
+        if counts[label] > 1:
+            suffix = key[-8:] if short[label, key[-8:]] == 1 else key
+            label = f"{label} ({suffix})"
+        result[key] = label
+    return result

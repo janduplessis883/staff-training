@@ -6,6 +6,7 @@ from training_data import (
     RECORD_SOURCE, as_date, calculate_training, categories, completion_properties, course_link, course_reference, has_completion,
     load_training, page_id, relations, renewal_date, today_london,
 )
+from training_ui import distinct_labels
 from training_evidence import attach_certificate, certificate_file
 
 st.title("Completion entry")
@@ -64,11 +65,11 @@ if not people:
     st.info("No active staff with a training category are available.")
     st.stop()
 
-def person_label(identifier):
-    person = people[identifier]
-    return f"{person.get('Name', 'Unnamed employee')} · {person['training_cat']}"
-
-staff_id = st.selectbox("Staff member", sorted(people, key=person_label), format_func=person_label)
+staff_labels = distinct_labels({
+    key: f"{row.get('Name') or 'Unnamed employee'} · {row['training_cat']}"
+    for key, row in people.items()
+})
+staff_id = st.selectbox("Staff member", sorted(people, key=staff_labels.get), format_func=staff_labels.get)
 staff_categories = categories(people[staff_id]["training_cat"])
 required = {
     row["notion_page_id"]: row for row in courses.to_dict("records")
@@ -90,10 +91,10 @@ if outstanding_only:
         st.info("No outstanding courses found. Turn off the sidebar filter to view all applicable courses.")
         st.stop()
 
-def course_label(identifier):
-    return required[identifier].get("course_name") or "Unnamed course"
-
-course_id = st.selectbox("Course", sorted(required, key=course_label), format_func=course_label)
+course_labels = distinct_labels({
+    key: row.get("course_name") or "Unnamed course" for key, row in required.items()
+})
+course_id = st.selectbox("Course", sorted(required, key=course_labels.get), format_func=course_labels.get)
 course = required[course_id]
 completed = st.date_input("Completion date", value=today_london(), max_value=today_london())
 upload = st.file_uploader(
@@ -141,8 +142,8 @@ if st.button("Save completion to Notion", type="primary", disabled=duplicate or 
             st.warning("This completion already exists in Notion. Refresh the page to see it.")
         else:
             properties = completion_properties(
-                staff_id, course_id, person_label(staff_id).split(" · ")[0],
-                course_label(course_id), completed, course.get("frequency"),
+                staff_id, course_id, people[staff_id].get("Name") or "Unnamed employee",
+                course.get("course_name") or "Unnamed course", completed, course.get("frequency"),
             )
             created = helper.new_page_to_data_source(RECORD_SOURCE, page_properties=properties)
             if certificate:

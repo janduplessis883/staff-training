@@ -9,7 +9,7 @@ from training_data import (
     as_date, categories,
     load_training, renewal_date, today_london,
 )
-from training_evidence import attach_certificate, certificate_file
+from training_evidence import certificate_file
 import requests
 
 st.title(":shimmer[Scan Certificates]")
@@ -127,16 +127,20 @@ def upload_batch(keys, existing_only=False):
     notice = st.empty()
     helper = NotionHelper(notion_token=token, max_retries=0, request_timeout=30)
     for key in keys:
-        matched = confirmed_fields(batch[key]["fields"], people, subjects, today_london())
-        if not matched:
+        matched = (batch[key].get("confirmed") if existing_only else
+                   confirmed_fields(batch[key]["fields"], people, subjects, today_london()))
+        if not matched or matched[0] not in people or matched[1] not in subjects:
+            batch[key]["error"] = "Confirm the staff member, course and date again before uploading."
             batch[key]["state"] = "review"
             continue
         person, course, completed = matched
+        batch[key]["confirmed"] = matched
         notice.info(f"Uploading {files[key][0]} to Notion…")
         batch[key].pop("error", None)
         batch[key].update(save_certificate(
             helper, person, course, completed, people[person]["Name"], course_labels[course],
             subjects[course].get("frequency"), *files[key], existing_only=existing_only,
+            expected_id=batch[key].get("record_id"),
         ))
     load_training.clear()
     st.rerun()
@@ -187,15 +191,7 @@ if item["state"] == "attachment pending":
     st.warning("The training record was created, but the certificate attachment could not be confirmed. Check Notion before retrying.")
     st.link_button("Open training record", f"https://app.notion.com/{item['record_id']}")
     if st.button("Retry attachment"):
-        try:
-            helper = NotionHelper(notion_token=token, max_retries=0, request_timeout=30)
-            attach_certificate(helper, item["record_id"], name, data)
-        except Exception as error:
-            st.error(f"Attachment could not be confirmed ({type(error).__name__}).")
-        else:
-            item["state"] = "saved"
-            load_training.clear()
-            st.rerun()
+        upload_batch([key], existing_only=True)
     if st.button("Attachment already present or no further upload needed"):
         item["state"] = "saved"
         load_training.clear()
@@ -219,11 +215,15 @@ person_options = sorted(people, key=lambda k: person_labels[k])
 course_options = sorted(subjects, key=lambda k: course_labels[k])
 person = suggested_id(fields.get("staff_name"), person_labels)
 course = suggested_id(fields.get("course"), course_labels)
+if item.get("confirmed"):
+    person, course, _ = item["confirmed"]
+    person = person if person in people else None
+    course = course if course in subjects else None
 person = st.selectbox("Confirm staff member", person_options, index=person_options.index(person) if person else None,
                       format_func=person_labels.get, key=f"person_{key}")
 course = st.selectbox("Confirm course", course_options, index=course_options.index(course) if course else None,
                       format_func=course_labels.get, key=f"course_{key}")
-suggested_date = as_date(fields.get("completion_date"))
+suggested_date = item["confirmed"][2] if item.get("confirmed") else as_date(fields.get("completion_date"))
 if suggested_date and not date(1900, 1, 1) <= suggested_date <= today_london():
     suggested_date = None
 completed = st.date_input("Confirm completion date", value=suggested_date,
@@ -245,6 +245,8 @@ if st.button("Confirm and save to Notion", type="primary", disabled=not valid):
     st.info("Uploading the confirmed certificate to Notion…")
     helper = NotionHelper(notion_token=token, max_retries=0, request_timeout=30)
     item.pop("error", None)
+    item["confirmed"] = (person, course, completed)
+    item.pop("record_id", None)
     item.update(save_certificate(
         helper, person, course, completed, people[person].get("Name") or "Staff",
         course_labels[course], subjects[course].get("frequency"), name, data,

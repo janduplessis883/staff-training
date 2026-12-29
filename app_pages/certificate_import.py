@@ -3,7 +3,9 @@ from datetime import date
 import streamlit as st
 from notionhelper import NotionHelper
 
-from certificate_extraction import ExtractionError, confirmed_fields, extract_certificate, image_key, suggested_id
+from certificate_extraction import (
+    ExtractionError, check_response, confirmed_fields, extract_certificate, image_key, suggested_id,
+)
 from certificate_import_service import save_certificate
 from training_data import (
     as_date, categories,
@@ -15,27 +17,50 @@ import requests
 st.title(":shimmer[Scan Certificates]")
 st.caption("Extract certificates, review unmatched details, then upload to Notion.")
 app_secrets = st.secrets.get("app", {})
+
+
+@st.cache_data(ttl=300, show_spinner="Loading OpenRouter models…")
+def vision_models(api_key: str) -> list[str]:
+    response = requests.get(
+        "https://openrouter.ai/api/v1/models", headers={"Authorization": f"Bearer {api_key}"},
+        timeout=8, allow_redirects=False,
+    )
+    check_response(response)
+    payload = response.json()
+    if not isinstance(payload, dict) or not isinstance(payload.get("data"), list):
+        raise ExtractionError("OpenRouter returned an invalid model catalogue.")
+    models = []
+    for entry in payload["data"]:
+        if not isinstance(entry, dict) or not isinstance(entry.get("architecture"), dict):
+            continue
+        inputs = entry["architecture"].get("input_modalities")
+        identifier = entry.get("id")
+        if isinstance(inputs, list) and "image" in inputs and isinstance(identifier, str) and identifier.strip():
+            models.append(identifier.strip())
+    if not models:
+        raise ExtractionError("No OpenRouter vision models are available.")
+    return models
+
+
 with st.sidebar:
-
-    resp = requests.get(
-        "https://openrouter.ai/api/v1/models",
-        headers={"Authorization": f"Bearer {st.secrets.get('app', {}).get('OPENROUTER_API_KEY')}"}
-    ).json()
-
-    vision = [m for m in resp["data"]
-        if "image" in m.get("architecture", {}).get("input_modalities", [])
-    ]
-    model_list = [v.get("id", {}) for v in vision]
-
-
-    provider = st.selectbox("Model provider", ["Local", "OpenRouter"], index=1)
+    provider = st.selectbox("Model provider", ["Local", "OpenRouter"])
     if provider == "OpenRouter":
         base_url = app_secrets.get("OPENROUTER_API_BASE_URL", "https://openrouter.ai/api/v1")
         api_key = app_secrets.get("OPENROUTER_API_KEY", "")
-        model = st.selectbox("Vision model", options=model_list, index=11, key="openrouter_model", icon=":material/router:")
-        consent = st.checkbox("Send certificate images to OpenRouter", help="Images may contain staff names and dates and will be processed externally.")
+        model = ""
         if not api_key:
             st.error("Set OPENROUTER_API_KEY in Streamlit secrets.")
+        else:
+            try:
+                model_list = vision_models(api_key)
+            except ExtractionError as error:
+                st.error(str(error))
+            except (requests.RequestException, ValueError):
+                st.error("Could not load OpenRouter models. Try again or select Local.")
+            else:
+                model = st.selectbox("Vision model", options=model_list, key="openrouter_model",
+                                     icon=":material/router:") or ""
+        consent = st.checkbox("Send certificate images to OpenRouter", help="Images may contain staff names and dates and will be processed externally.")
     else:
         base_url = app_secrets.get("CERTIFICATE_API_BASE_URL", "http://127.0.0.1:8000/v1")
         api_key = app_secrets.get("CERTIFICATE_API_KEY", "")

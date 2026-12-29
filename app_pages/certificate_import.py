@@ -5,11 +5,11 @@ from notionhelper import NotionHelper
 
 from certificate_extraction import ExtractionError, confirmed_fields, extract_certificate, image_key, suggested_id
 from certificate_import_service import save_certificate
+from training_ui import distinct_labels
 from training_data import (
     as_date, categories,
     load_training, renewal_date, today_london,
 )
-from training_ui import distinct_labels
 from training_evidence import attach_certificate, certificate_file
 import requests
 

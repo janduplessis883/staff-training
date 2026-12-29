@@ -223,9 +223,11 @@ person = st.selectbox("Confirm staff member", person_options, index=person_optio
                       format_func=person_labels.get, key=f"person_{key}")
 course = st.selectbox("Confirm course", course_options, index=course_options.index(course) if course else None,
                       format_func=course_labels.get, key=f"course_{key}")
-suggested_date = item["confirmed"][2] if item.get("confirmed") else as_date(fields.get("completion_date"))
+suggested_date = as_date(fields.get("completion_date"))
 if suggested_date and not date(1900, 1, 1) <= suggested_date <= today_london():
     suggested_date = None
+if item.get("confirmed"):
+    suggested_date = item["confirmed"][2]
 completed = st.date_input("Confirm completion date", value=suggested_date,
                           min_value=date(1900, 1, 1), max_value=today_london(), key=f"date_{key}")
 

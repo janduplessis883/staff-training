@@ -7,6 +7,7 @@ from certificate_extraction import (
     ExtractionError, check_response, confirmed_fields, extract_certificate, image_key, suggested_id,
 )
 from certificate_import_service import save_certificate
+from training_ui import distinct_labels
 from training_data import (
     as_date, categories,
     load_training, renewal_date, today_london,
@@ -236,8 +237,10 @@ else:
     st.info("Review is required when staff, course or date cannot be matched uniquely.")
 st.write({ "Staff name": fields.get("staff_name"), "Course": fields.get("course"),
            "Completion date": fields.get("completion_date") })
-person_options = sorted(people, key=lambda k: person_labels[k])
-course_options = sorted(subjects, key=lambda k: course_labels[k])
+person_display = distinct_labels(person_labels)
+course_display = distinct_labels(course_labels)
+person_options = sorted(people, key=person_display.__getitem__)
+course_options = sorted(subjects, key=course_display.__getitem__)
 person = suggested_id(fields.get("staff_name"), person_labels)
 course = suggested_id(fields.get("course"), course_labels)
 if item.get("confirmed"):
@@ -245,9 +248,9 @@ if item.get("confirmed"):
     person = person if person in people else None
     course = course if course in subjects else None
 person = st.selectbox("Confirm staff member", person_options, index=person_options.index(person) if person else None,
-                      format_func=person_labels.get, key=f"person_{key}")
+                      format_func=person_display.__getitem__, key=f"person_{key}")
 course = st.selectbox("Confirm course", course_options, index=course_options.index(course) if course else None,
-                      format_func=course_labels.get, key=f"course_{key}")
+                      format_func=course_display.__getitem__, key=f"course_{key}")
 suggested_date = as_date(fields.get("completion_date"))
 if suggested_date and not date(1900, 1, 1) <= suggested_date <= today_london():
     suggested_date = None

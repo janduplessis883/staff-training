@@ -81,15 +81,24 @@ with st.expander("Plain-text email preview"):
     st.text(text)
 if test_mode:
     st.warning("Testing mode is on. All selected reminders will go to the test address.")
-confirmed = st.checkbox(f"Confirm sending {len(selected)} email(s)")
+batch_rows = report[report["Staff page ID"].isin(selected)]
+batch = (test_mode, test_email, message, batch_rows.to_json(orient="records"))
+if st.session_state.get("reminder_batch") != batch:
+    st.session_state.reminder_confirmed = False
+    st.session_state.reminder_batch = batch
+
+destination = "the test address" if test_mode else "live staff addresses"
+confirmed = st.checkbox(f"Confirm sending {len(selected)} email(s) to {destination}", key="reminder_confirmed")
 api_key = secrets.get("RESEND_API_KEY", "")
 if not api_key:
     st.error("Set RESEND_API_KEY in Streamlit secrets to send emails.")
 if test_mode and not valid_email(test_email):
     st.error("Enter a valid test email address.")
 
-if st.button("Send reminders", type="primary",
-             disabled=not confirmed or not api_key or (test_mode and not valid_email(test_email))):
+can_send = confirmed and bool(api_key) and (not test_mode or valid_email(test_email))
+if st.button("Send reminders", type="primary", disabled=not can_send) and can_send:
+    # Consume confirmation before delivery, even if the run is interrupted.
+    del st.session_state.reminder_batch
     results = []
     for identifier in selected:
         rows = report[report["Staff page ID"].eq(identifier)]
@@ -97,5 +106,9 @@ if st.button("Send reminders", type="primary",
         recipient = test_email if test_mode else emails[identifier]
         success, detail = send_reminder(api_key, recipient, subject, body, text)
         results.append({"Staff": names[identifier], "Recipient": recipient, "Result": detail})
+    st.session_state.reminder_results = results
+    st.rerun()
+
+if results := st.session_state.pop("reminder_results", None):
     st.dataframe(results, hide_index=True)
     st.info("Check the results before sending another batch.")

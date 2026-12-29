@@ -104,6 +104,8 @@ def calculate_training(staff: pd.DataFrame, courses: pd.DataFrame, records: pd.D
             latest[key] = (completed, as_date(record.get("next_due_date")))
 
     rows, missing_categories = [], []
+    catalogue_categories = {category for course in courses.to_dict("records")
+                            for category in categories(course.get("departments"))}
     active_names = Counter(str(p.get("Name") or "") for p in staff.to_dict("records") if p.get("Archive") is not True)
     for person in staff.to_dict("records"):
         if person.get("Archive") is True:
@@ -115,6 +117,9 @@ def calculate_training(staff: pd.DataFrame, courses: pd.DataFrame, records: pd.D
         if not required_categories:
             missing_categories.append(name)
             continue
+        unmatched = required_categories - catalogue_categories
+        if unmatched:
+            missing_categories.append(f"{name} — {', '.join(sorted(unmatched))}")
         for course in courses.to_dict("records"):
             if not required_categories.intersection(categories(course.get("departments"))):
                 continue

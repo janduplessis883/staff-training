@@ -12,6 +12,15 @@ COLOURS = {
 }
 
 
+def show_category_gaps(missing):
+    if missing:
+        st.warning(f"Training coverage is incomplete for {len(missing)} active staff member(s).")
+        with st.expander("Staff with missing or unmatched training categories"):
+            st.caption("Names without a category have none assigned. Listed categories match no courses.")
+            for entry in sorted(missing):
+                st.text(entry)
+
+
 def training_view_data():
     with st.sidebar:
         st.header("Training filters")
@@ -28,10 +37,7 @@ def training_view_data():
         st.warning("The staff directory or course catalogue is empty.")
         st.stop()
     rows, missing = calculate_training(staff, courses, records, today_london(), int(due_days))
-    if missing:
-        with st.expander(f"{len(missing)} active staff without a training category"):
-            st.write(", ".join(sorted(missing)))
-        st.caption("Staff without a training category are excluded until their Notion profile is updated.")
+    show_category_gaps(missing)
     if rows.empty:
         st.info("No required training pairs were found. Check employee training_cat and course departments.")
         st.stop()

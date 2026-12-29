@@ -2,6 +2,7 @@ import streamlit as st
 
 from training_data import load_training, today_london
 from training_reminders import REMINDER_STATUSES, reminder_message, reminder_report, send_reminder, valid_email
+from training_ui import show_category_gaps
 
 st.title("Training reminders")
 st.caption("Generate a report from Notion and email each selected staff member their outstanding training list.")
@@ -22,10 +23,14 @@ except Exception as error:
     st.error(f"Unable to load the training report ({type(error).__name__}).")
     st.stop()
 
-if missing:
-    st.warning(f"{len(missing)} active staff member(s) have no training category and are excluded.")
-    with st.expander("Staff requiring a training category"):
-        st.write(", ".join(sorted(missing)))
+if staff.empty or courses.empty:
+    st.warning("The staff directory or course catalogue is empty. Check the Notion sources.")
+    st.stop()
+
+show_category_gaps(missing)
+if not summary["Count"].sum() and not review_count:
+    st.warning("No required training pairs were found. Check staff categories and course departments.")
+    st.stop()
 
 metrics = st.columns(4)
 metrics[0].metric("Staff needing reminders", report["Staff page ID"].nunique())
@@ -41,7 +46,10 @@ if review_count:
     st.warning(f"{review_count} additional training item(s) need configuration review.")
 
 if report.empty:
-    st.success("No outstanding training matches the current settings.")
+    if missing or review_count:
+        st.info("No reminders are due for the assessed courses. Resolve the warnings above to verify coverage.")
+    else:
+        st.success("No outstanding training matches the current settings.")
     st.stop()
 
 st.subheader("Training report")

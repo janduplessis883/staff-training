@@ -46,13 +46,18 @@ if report.empty:
 
 st.subheader("Training report")
 statuses = st.multiselect("Report statuses", REMINDER_STATUSES, default=REMINDER_STATUSES)
-display = report[report["Status"].isin(statuses)][["Staff", "Category", "Course", "Status", "Next due"]]
+report = report[report["Status"].isin(statuses)]
+display = report[["Staff", "Category", "Course", "Status", "Next due"]]
 st.dataframe(display, hide_index=True, width="stretch", alt="Outstanding mandatory training by staff member.")
 st.download_button("Download report as CSV", display.to_csv(index=False).encode("utf-8-sig"),
                    file_name="training_reminders.csv", mime="text/csv")
 
+if report.empty:
+    st.info("Select a status with matching training to send reminders.")
+    st.stop()
+
 st.subheader("Email reminders")
-st.caption("Each recipient gets one email containing their own outstanding courses.")
+st.caption("Each recipient gets one email containing their own courses matching the selected report statuses.")
 people = report[["Staff page ID", "Staff", "Email"]].drop_duplicates("Staff page ID")
 eligible = people[people["Email"].map(valid_email)]
 if len(eligible) < len(people):

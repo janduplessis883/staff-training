@@ -40,14 +40,18 @@ def training_view_data():
 
 def filter_training(rows, include_status=False):
     with st.sidebar:
-        categories = st.multiselect("Training categories", sorted(rows["Category"].unique()))
+        options = sorted({category for matches in rows["Matching categories"] for category in matches})
+        categories = st.multiselect("Training categories", options)
         staff = st.multiselect("Staff members", sorted(rows["Staff"].unique()))
         courses = st.multiselect("Courses", sorted(rows["Course"].unique()))
         statuses = st.multiselect("Status", STATUSES) if include_status else []
-    for column, selected in [("Category", categories), ("Staff", staff), ("Course", courses), ("Status", statuses)]:
+    if categories:
+        selected_categories = set(categories)
+        rows = rows[rows["Matching categories"].map(lambda matches: not matches.isdisjoint(selected_categories))]
+    for column, selected in [("Staff", staff), ("Course", courses), ("Status", statuses)]:
         if selected:
             rows = rows[rows[column].isin(selected)]
-    return rows
+    return rows.drop(columns=["Matching categories"])
 
 
 def style_status(value):

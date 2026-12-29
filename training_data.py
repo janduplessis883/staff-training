@@ -13,7 +13,7 @@ from notionhelper import NotionHelper
 COURSE_SOURCE = "43dfdfd6-8a97-809b-8a0b-000b5b17f1da"
 RECORD_SOURCE = "43dfdfd6-8a97-802c-b1cc-000be19e8936"
 STATUSES = ["Overdue", "Not completed", "Due soon", "Valid", "Review"]
-COLUMNS = ["Staff", "Category", "Course", "Completed", "Next due", "Status", "Course ID"]
+COLUMNS = ["Staff", "Category", "Course", "Completed", "Next due", "Status", "Course ID", "Matching categories"]
 
 
 def today_london() -> date:
@@ -116,7 +116,8 @@ def calculate_training(staff: pd.DataFrame, courses: pd.DataFrame, records: pd.D
             missing_categories.append(name)
             continue
         for course in courses.to_dict("records"):
-            if not required_categories.intersection(categories(course.get("departments"))):
+            matching = required_categories.intersection(categories(course.get("departments")))
+            if not matching:
                 continue
             key = (page_id(person["notion_page_id"]), page_id(course["notion_page_id"]))
             completed, recorded_due = latest.get(key, (None, None))
@@ -144,6 +145,7 @@ def calculate_training(staff: pd.DataFrame, courses: pd.DataFrame, records: pd.D
                 "Course": course.get("course_name") or "Unnamed course",
                 "Completed": completed, "Next due": due, "Status": status,
                 "Course ID": course_reference(course),
+                "Matching categories": matching,
             })
             if include_ids:
                 rows[-1].update({"Staff page ID": person["notion_page_id"], "Course page ID": course["notion_page_id"]})

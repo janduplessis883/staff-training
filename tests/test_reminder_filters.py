@@ -7,10 +7,10 @@ from streamlit.testing.v1 import AppTest
 
 
 class ReminderFilterTests(unittest.TestCase):
-    @patch("training_data.load_training", return_value=(None, None, None))
+    @patch("training_data.load_training")
     @patch("training_reminders.reminder_report")
     @patch("training_reminders.send_reminder", return_value=(True, "Sent"))
-    def test_only_matching_people_and_courses_are_included(self, send, reminder_report, _load):
+    def test_only_matching_people_and_courses_are_included(self, send, reminder_report, load):
         report = pd.DataFrame([
             ("a", "Alex", "a@example.org", "Late", "Overdue"),
             ("a", "Alex", "a@example.org", "Soon", "Due soon"),
@@ -18,6 +18,9 @@ class ReminderFilterTests(unittest.TestCase):
         ], columns=["Staff page ID", "Staff", "Email", "Course", "Status"])
         report["Category"] = "Admin"
         report["Next due"] = None
+        staff = pd.DataFrame({"Name": ["Alex", "Blair"]})
+        courses = pd.DataFrame({"course_name": ["Late", "Soon"]})
+        load.return_value = staff, courses, pd.DataFrame()
         summary = pd.DataFrame({"Status": ["Overdue", "Due soon"], "Count": [1, 2]})
         reminder_report.return_value = report, [], summary, 0
         app = AppTest.from_file(str(Path(__file__).resolve().parents[1] / "app_pages/reminders.py"))
